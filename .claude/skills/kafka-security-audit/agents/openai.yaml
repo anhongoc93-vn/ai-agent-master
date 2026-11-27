@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kafka Security Audit"
+  short_description: "Audit Kafka identity, encryption, access and secrets"
+  default_prompt: "Dùng $kafka-security-audit để xử lý yêu cầu Kafka này theo phạm vi và bằng chứng hiện có."

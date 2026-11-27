@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kafka DLQ Review"
+  short_description: "Review durable failure routing and replay readiness"
+  default_prompt: "Dùng $kafka-dlq-review để xử lý yêu cầu Kafka này theo phạm vi và bằng chứng hiện có."

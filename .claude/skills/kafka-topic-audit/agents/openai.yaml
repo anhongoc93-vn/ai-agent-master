@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kafka Topic Audit"
+  short_description: "Review topic durability, retention and governance"
+  default_prompt: "Dùng $kafka-topic-audit để xử lý yêu cầu Kafka này theo phạm vi và bằng chứng hiện có."

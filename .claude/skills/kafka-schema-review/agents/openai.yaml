@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kafka Schema Review"
+  short_description: "Review format-specific compatibility and safe rollout"
+  default_prompt: "Dùng $kafka-schema-review để xử lý yêu cầu Kafka này theo phạm vi và bằng chứng hiện có."

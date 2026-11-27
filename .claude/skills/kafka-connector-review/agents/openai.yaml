@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kafka Connector Review"
+  short_description: "Review Connect tasks, error paths and configuration"
+  default_prompt: "Dùng $kafka-connector-review để xử lý yêu cầu Kafka này theo phạm vi và bằng chứng hiện có."

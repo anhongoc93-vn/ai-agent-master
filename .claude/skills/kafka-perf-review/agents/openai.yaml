@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kafka Performance Review"
+  short_description: "Tune clients against measured latency and throughput"
+  default_prompt: "Dùng $kafka-perf-review để xử lý yêu cầu Kafka này theo phạm vi và bằng chứng hiện có."

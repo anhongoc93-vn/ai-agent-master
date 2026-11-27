@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kafka Consumer Lag"
+  short_description: "Diagnose lag with offset history and partition data"
+  default_prompt: "Dùng $kafka-consumer-lag để xử lý yêu cầu Kafka này theo phạm vi và bằng chứng hiện có."

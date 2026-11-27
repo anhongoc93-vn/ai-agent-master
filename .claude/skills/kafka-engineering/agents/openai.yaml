@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kafka Engineering"
+  short_description: "Route Kafka readiness and reliability workflows"
+  default_prompt: "Dùng $kafka-engineering để xử lý yêu cầu Kafka này theo phạm vi và bằng chứng hiện có."

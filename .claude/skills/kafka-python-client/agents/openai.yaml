@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kafka Python Client"
+  short_description: "Build Python clients with explicit delivery semantics"
+  default_prompt: "Dùng $kafka-python-client để xử lý yêu cầu Kafka này theo phạm vi và bằng chứng hiện có."

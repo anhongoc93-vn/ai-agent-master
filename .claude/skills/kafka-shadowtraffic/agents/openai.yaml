@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kafka ShadowTraffic"
+  short_description: "Generate bounded synthetic Kafka event configurations"
+  default_prompt: "Dùng $kafka-shadowtraffic để xử lý yêu cầu Kafka này theo phạm vi và bằng chứng hiện có."
